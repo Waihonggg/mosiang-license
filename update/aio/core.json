@@ -1,6 +1,6 @@
 {
- "ver": 43,
- "sig": "MEQCIBFd1Sl5ZcrvjJY7D8c2Z2e4wrxscBtFJz8BBahtRLWLAiBKoyD37Z7S9aSWQSRueGFoaIXlQhM+rjsH79rZti9aoQ==",
- "note": "绑定服务换网址（Cloudflare 子域名改成 mosiangtopup）：不绑设备的激活码第一次激活不再显示「需要联网」",
- "date": "2026-12-02T15:08"
+ "ver": 44,
+ "sig": "MEYCIQChv6T46gkwL5g0GFqKysuM1b1uUYjGFxrQN50AEdZlKwIhAJFM4VcI2ljHvxlBevy2sPKKnvM5RhFYMnajcCUd4AOb",
+ "note": "截图权限卡住会自己重开、暂停后继续不再停掉打王、关挂机少白等、地图名只认出「州」也认得兰州",
+ "date": "2026-12-02T17:21"
 }
