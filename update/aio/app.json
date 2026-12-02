@@ -1,6 +1,6 @@
 {
- "ver": 42,
- "sig": "MEQCIBUf5XXX0W3NzgSFHdnIxtL66W3MOQ/iNTnBYItNAm8/AiAlTjPFMJztmkJF+dSVo285WoY/pi/fMszyAsqHwEUJuQ==",
- "note": "自动接着跑不会打断暂停：断的时候是暂停着的（玩家自己在操作），重开 App 不自动跑",
- "date": "2026-11-28T03:07"
+ "ver": 43,
+ "sig": "MEUCIFFLHizIWyOhxeGPoW+akOGHjrNcbAeOn0nGrV70n5YvAiEA2O69fQ8BY+5fKa5ELBswOsH6CZbnKggkg6paoCfe1T8=",
+ "note": "绑定服务换网址（Cloudflare 子域名改成 mosiangtopup）：不绑设备的激活码第一次激活不再显示「需要联网」",
+ "date": "2026-12-02T15:08"
 }
