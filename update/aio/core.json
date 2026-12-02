@@ -1,6 +1,6 @@
 {
- "ver": 47,
- "sig": "MEQCICWyDm+6sgZq32x3Eu/qori3TNkpZ5aDtxknQVjxZv94AiAEU7U9xGjmG2EHX3V792qVEwawYV9BD+bRVfO+OPSW/A==",
- "note": "背包整理离出发45秒前先停、下次接着做；传书从上次那屏找起",
- "date": "2026-12-02T19:50"
+ "ver": 48,
+ "sig": "MEUCIQCFw/tKDmGjC+d8hMuqDS18+aCCER7MZDyLOA71qjSTlAIgNhXpekKGKoF36N9BxFzPofzEGCCNAAs4U31ucOMXCoU=",
+ "note": "Boss 列表读不到时间/血量的行放大再读（活着的王不再被跳过）",
+ "date": "2026-12-02T21:05"
 }
