@@ -1,6 +1,6 @@
 {
- "ver": 44,
- "sig": "MEYCIQChv6T46gkwL5g0GFqKysuM1b1uUYjGFxrQN50AEdZlKwIhAJFM4VcI2ljHvxlBevy2sPKKnvM5RhFYMnajcCUd4AOb",
- "note": "截图权限卡住会自己重开、暂停后继续不再停掉打王、关挂机少白等、地图名只认出「州」也认得兰州",
- "date": "2026-12-02T17:21"
+ "ver": 45,
+ "sig": "MEUCIE8xPDsWBGuD1QMkFQo9KSj3D6W2v4msMoAusQoTlRu+AiEAzRqjDqdXPDdnHvw5Srz+RSJtklNtjXfnfcBjC5s9tfQ=",
+ "note": "血量往上跳要读两次才算、挂机字被挡住先看人物在不在动再警告、绕过兰州的那趟不记路上时间",
+ "date": "2026-12-02T17:25"
 }
