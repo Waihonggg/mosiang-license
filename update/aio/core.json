@@ -1,6 +1,6 @@
 {
- "ver": 48,
- "sig": "MEUCIQCFw/tKDmGjC+d8hMuqDS18+aCCER7MZDyLOA71qjSTlAIgNhXpekKGKoF36N9BxFzPofzEGCCNAAs4U31ucOMXCoU=",
- "note": "Boss 列表读不到时间/血量的行放大再读（活着的王不再被跳过）",
- "date": "2026-12-02T21:05"
+ "ver": 49,
+ "sig": "MEYCIQDPpjow7ULhIS9x5HnXyuWBxe2mXpzaKAzA6+C6dIJzAQIhAPmyN3fw69zw1GEJu4ThVYpuSKtWw03H50/r4+RoeEvf",
+ "note": "检查新版限时90秒，失败/卡住20分钟后再试（以前要等3小时）",
+ "date": "2026-12-02T22:28"
 }
