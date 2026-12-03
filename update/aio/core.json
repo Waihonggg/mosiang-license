@@ -1,6 +1,6 @@
 {
- "ver": 51,
- "sig": "MEUCIGINhEjfpSTBBWim3oehPyL1ZhCZQw8HpSKqGhau9i1NAiEA6pm6m+XE1O1L5pyrEqjsKVslM6ji6pqVQbn/hR6Ctgc=",
- "note": "清包加「一键出售金色装备」（只勾金，默认关，在清包页打开）",
- "date": "2026-12-03T16:15"
+ "ver": 52,
+ "sig": "MEYCIQCJ+Te4lX9XrjpiHFVVTm7KZKnZ5TWB7LH+eL8Ugjz2jQIhAMN2fYQURLIe/8NEae0K61ZQ5Ivyc3EAR7LHOISyqSfD",
+ "note": "一键出售金装：认得出绿色的勾了（#51 勾上又取消，没卖出去）",
+ "date": "2026-12-03T16:26"
 }
