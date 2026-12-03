@@ -1,6 +1,6 @@
 {
- "ver": 55,
- "sig": "MEYCIQDrJQaZVsgTumiRH5XQ/DXCfV8SYg3H0Q4bzzSW+ncMMwIhAI7KBAnaYZhu4RpQmBXXA9RRuqPg13616reogAFUHAmV",
- "note": "一键出售：确认框读不到「确定」会先取消，不会留在画面上挡住打王",
- "date": "2026-12-03T20:44"
+ "ver": 56,
+ "sig": "MEQCIAUZGSeneEpoP7ZhRX4VnaoWUI7GqIYx8Fd6shZvv3tWAiA/aDCZ4bzcLjJepK6mGDayW2XRw+Ri4fjWnL0VjckbTQ==",
+ "note": "回到挂机点更快开挂机：坐标字压在浅色石头上读不到时，放大再读（以前会站着 40 秒、再走一次）",
+ "date": "2026-12-03T21:14"
 }
