@@ -1,6 +1,6 @@
 {
- "ver": 52,
- "sig": "MEYCIQCJ+Te4lX9XrjpiHFVVTm7KZKnZ5TWB7LH+eL8Ugjz2jQIhAMN2fYQURLIe/8NEae0K61ZQ5Ivyc3EAR7LHOISyqSfD",
- "note": "一键出售金装：认得出绿色的勾了（#51 勾上又取消，没卖出去）",
- "date": "2026-12-03T16:26"
+ "ver": 53,
+ "sig": "MEQCIFfm8ytv+J0hdgJXwycHI0K62ZhjqXMEnj9LWPtD/az2AiAboDqN/c9r1n8Hb70f3Lbs91Q+cQ5S3NO0QY3LxhuIGQ==",
+ "note": "修复一键出售金装：「技能正在冷却中」这类浮字盖住窗口的字时，会勾好金却没按出售；按了没反应会再按",
+ "date": "2026-12-03T20:13"
 }
