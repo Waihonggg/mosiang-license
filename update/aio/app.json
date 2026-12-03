@@ -1,6 +1,6 @@
 {
- "ver": 56,
- "sig": "MEQCIAUZGSeneEpoP7ZhRX4VnaoWUI7GqIYx8Fd6shZvv3tWAiA/aDCZ4bzcLjJepK6mGDayW2XRw+Ri4fjWnL0VjckbTQ==",
- "note": "回到挂机点更快开挂机：坐标字压在浅色石头上读不到时，放大再读（以前会站着 40 秒、再走一次）",
- "date": "2026-12-03T21:14"
+ "ver": 57,
+ "sig": "MEYCIQC3PlmCivBrPOf0xaDvhCgc5seE1pViYKeg+iuA0n0kUwIhAIYLZfwtvBoHP1IfzEjZ/8VlKtXPrU/R2LFD2FQZjwIv",
+ "note": "传送失败是因为挂机没关掉时，关掉后直接再传送一次，不再绕兰州；真要绕兰州时一到就出发（s7 业火漏打）",
+ "date": "2026-12-03T22:35"
 }
