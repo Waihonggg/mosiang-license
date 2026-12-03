@@ -1,6 +1,6 @@
 {
- "ver": 50,
- "sig": "MEUCIGrJN6zb03riQIV3ouVPIxjZUPrZJ/ynn9gaPHMBdoNfAiEAnaPR0TNMtV4C4biE6J4lEWkqGfcOHpx1WgNoaLPnENM=",
- "note": "录挂机点 / 回挂机点：莫高窟一楼和二楼、泰山南麓和北麓不会再点错",
- "date": "2026-12-03T15:54"
+ "ver": 51,
+ "sig": "MEUCIGkK2J1LIkmVxrXBEpsctZEhX/3bLFR7kyk78rr1wjNeAiEA0KTcMG+kDbkmqiqZk+zLGutYDm2B46SqpCjhiHQUwow=",
+ "note": "清包加「一键出售金色装备」（只勾金，默认关，在清包页打开）",
+ "date": "2026-12-03T16:15"
 }
