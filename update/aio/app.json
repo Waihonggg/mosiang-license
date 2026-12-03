@@ -1,6 +1,6 @@
 {
- "ver": 54,
- "sig": "MEYCIQC9oEsq1BHlFHNY+RMNd2di9FU3JO6dLhOT4yZbNc77EQIhALwPef8rseSbZup0SbIGbb69PEkhZASHpjExUwSoYCzw",
- "note": "一键出售金装没卖成（或刚打开）→ 下一个空档先补卖一次，不用等 3 小时",
- "date": "2026-12-03T20:16"
+ "ver": 55,
+ "sig": "MEYCIQDrJQaZVsgTumiRH5XQ/DXCfV8SYg3H0Q4bzzSW+ncMMwIhAI7KBAnaYZhu4RpQmBXXA9RRuqPg13616reogAFUHAmV",
+ "note": "一键出售：确认框读不到「确定」会先取消，不会留在画面上挡住打王",
+ "date": "2026-12-03T20:44"
 }
