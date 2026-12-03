@@ -1,6 +1,6 @@
 {
- "ver": 49,
- "sig": "MEUCIQCHUUGgEkMXkyPmeTOcimkvh6UB7kkCdHAEwgbMnntt+gIgTgZjnHybAjit0My3jC2WFthvgUd3QZ5BtqsQzwsjZbk=",
- "note": "检查新版限时90秒，失败/卡住20分钟后再试（以前要等3小时）",
- "date": "2026-12-02T22:28"
+ "ver": 50,
+ "sig": "MEUCIGrJN6zb03riQIV3ouVPIxjZUPrZJ/ynn9gaPHMBdoNfAiEAnaPR0TNMtV4C4biE6J4lEWkqGfcOHpx1WgNoaLPnENM=",
+ "note": "录挂机点 / 回挂机点：莫高窟一楼和二楼、泰山南麓和北麓不会再点错",
+ "date": "2026-12-03T15:54"
 }
