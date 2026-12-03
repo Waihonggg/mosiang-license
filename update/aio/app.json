@@ -1,6 +1,6 @@
 {
- "ver": 53,
- "sig": "MEUCIDkzqlGPaag40ceMdwUmkzorWXzrSUia4OXvp9xdpsxaAiEAhbPt2TocIEJaAgH6j4xzMMwdMIqDTh3oLs3beQz0MMg=",
- "note": "修复一键出售金装：「技能正在冷却中」这类浮字盖住窗口的字时，会勾好金却没按出售；按了没反应会再按",
- "date": "2026-12-03T20:13"
+ "ver": 54,
+ "sig": "MEYCIQC9oEsq1BHlFHNY+RMNd2di9FU3JO6dLhOT4yZbNc77EQIhALwPef8rseSbZup0SbIGbb69PEkhZASHpjExUwSoYCzw",
+ "note": "一键出售金装没卖成（或刚打开）→ 下一个空档先补卖一次，不用等 3 小时",
+ "date": "2026-12-03T20:16"
 }
