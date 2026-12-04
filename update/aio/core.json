@@ -1,6 +1,6 @@
 {
- "ver": 58,
- "sig": "MEYCIQCXkBMP7vG8cx206fSsXiieNw0gEfkBvQJpM6ayxZ5gIAIhALejeHUSAW72UOHVPCF6QyWlC2HBExm1YonKW73uLFcC",
- "note": "Boss 刚复活那一刻列表读不到它时不再跳过，直接过去打；清背包前先重新看一次 Boss 表",
- "date": "2026-12-04T18:55"
+ "ver": 59,
+ "sig": "MEQCICJ3vSp+gl43vQiLJfaW0QF6FlkKGr0lJopsnxTISuP2AiBBgRLZOm64mKLsbbx/rm/8I+nGQrrc69veGPkunbFhHw==",
+ "note": "回到挂机点后坐标字读不清也马上开挂机（以前会站着几分钟再重开游戏）",
+ "date": "2026-12-04T19:46"
 }
