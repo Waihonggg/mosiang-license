@@ -1,6 +1,6 @@
 {
- "ver": 62,
- "sig": "MEYCIQC2r6aCzggdKg8RPlTpeQH4HjTb5m+4lFRdH2CX91QqTAIhAKJZDef0qgz89XVSiU9iQAj+QGxlN/oA7pmCUTCU3XI3",
- "note": "寄藏宝图：等确认框出来再按，真的寄出才算；画面被挡住时会自己关掉或重启游戏",
- "date": "2026-12-04T21:58"
+ "ver": 63,
+ "sig": "MEUCIAVPSSijd3WZ5uCHaTB8SIR6o4yGqWInCC6tHKIAGnHnAiEA3uUkjY2TkymYF9Wp8MWji7BOSv+sD5BWaDTe5hRLJYg=",
+ "note": "寄信附上前再看一次名字，不会附错；确认框晚出来挡住主画面时按取消",
+ "date": "2026-12-04T22:11"
 }
