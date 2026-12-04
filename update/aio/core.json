@@ -1,6 +1,6 @@
 {
- "ver": 60,
- "sig": "MEUCIGKQSSOh5ePBJq3T3KYgH5sf7WByD/3/5MyPXZTxoChXAiEAi7av3FLUg6sVM8HgxDCPL+46yjuEDHWXZnVPF0K1J+M=",
- "note": "背包快满会提前整理，不等3小时（每半小时看一次格数）；整理完告诉你背包还有几格",
- "date": "2026-12-04T21:39"
+ "ver": 61,
+ "sig": "MEQCIF+LjJmwSsIl1LWaX0EQzod18FnH3hfFskih1aen/NIeAiAf9mZoBzhEhrgO5fPG0f2d7cdAbtyidMGMw2mi9pnsTQ==",
+ "note": "画面被确认框挡住时按取消；还是关不掉就重启游戏，不会一直停着漏王",
+ "date": "2026-12-04T21:54"
 }
