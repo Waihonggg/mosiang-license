@@ -1,6 +1,6 @@
 {
- "ver": 59,
- "sig": "MEQCICJ3vSp+gl43vQiLJfaW0QF6FlkKGr0lJopsnxTISuP2AiBBgRLZOm64mKLsbbx/rm/8I+nGQrrc69veGPkunbFhHw==",
- "note": "回到挂机点后坐标字读不清也马上开挂机（以前会站着几分钟再重开游戏）",
- "date": "2026-12-04T19:46"
+ "ver": 60,
+ "sig": "MEUCIGKQSSOh5ePBJq3T3KYgH5sf7WByD/3/5MyPXZTxoChXAiEAi7av3FLUg6sVM8HgxDCPL+46yjuEDHWXZnVPF0K1J+M=",
+ "note": "背包快满会提前整理，不等3小时（每半小时看一次格数）；整理完告诉你背包还有几格",
+ "date": "2026-12-04T21:39"
 }
