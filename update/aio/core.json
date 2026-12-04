@@ -1,6 +1,6 @@
 {
- "ver": 63,
- "sig": "MEUCIAVPSSijd3WZ5uCHaTB8SIR6o4yGqWInCC6tHKIAGnHnAiEA3uUkjY2TkymYF9Wp8MWji7BOSv+sD5BWaDTe5hRLJYg=",
- "note": "寄信附上前再看一次名字，不会附错；确认框晚出来挡住主画面时按取消",
- "date": "2026-12-04T22:11"
+ "ver": 64,
+ "sig": "MEQCID9AW1qUzAat2CVfGG7GpBzXNXYBgTRZ+kzTm7uZ0eKcAiBMTMD+V/OlRAqxqCIK/kLTPvpWUmOLcWeR43fjxEIv7g==",
+ "note": "清背包找宠物书：图标没出齐会等、翻页没动会多划一次，不再只看第 1 页就结束；翻不过去会在通知里写明",
+ "date": "2026-12-04T22:26"
 }
