@@ -1,6 +1,6 @@
 {
- "ver": 64,
- "sig": "MEQCIDATj+U0ciznxgTeMzY7Cn2Qheuw6cTuVjjHSXK4Ro6pAiBWfYIT8bs1PP51rYdD0C2586VTg+JdhHbp4tq1JHVM0A==",
- "note": "清背包找宠物书：图标没出齐会等、翻页没动会多划一次，不再只看第 1 页就结束；翻不过去会在通知里写明",
- "date": "2026-12-04T22:26"
+ "ver": 65,
+ "sig": "MEUCIQC2g6hEqtfI8PFgfwvQOeODHrT50xDcJsJ/a4h9gIY8EwIgGCVsVOQJ2fArg+nfYldYza9XV4oStWS/yHf+v1ISpOM=",
+ "note": "清背包：浮字盖住的图标会再看一次，不会误点开装备",
+ "date": "2026-12-04T23:38"
 }
