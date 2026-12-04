@@ -1,6 +1,6 @@
 {
- "ver": 61,
- "sig": "MEQCIF+LjJmwSsIl1LWaX0EQzod18FnH3hfFskih1aen/NIeAiAf9mZoBzhEhrgO5fPG0f2d7cdAbtyidMGMw2mi9pnsTQ==",
- "note": "画面被确认框挡住时按取消；还是关不掉就重启游戏，不会一直停着漏王",
- "date": "2026-12-04T21:54"
+ "ver": 62,
+ "sig": "MEYCIQC2r6aCzggdKg8RPlTpeQH4HjTb5m+4lFRdH2CX91QqTAIhAKJZDef0qgz89XVSiU9iQAj+QGxlN/oA7pmCUTCU3XI3",
+ "note": "寄藏宝图：等确认框出来再按，真的寄出才算；画面被挡住时会自己关掉或重启游戏",
+ "date": "2026-12-04T21:58"
 }
