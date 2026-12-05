@@ -1,6 +1,6 @@
 {
- "ver": 66,
- "sig": "MEYCIQCNWJsqZs8x3k5pdkYiGsLKmr9maAUFpDtDIjN8Q20jpQIhAOwFx7Nmmne8PHkiKqvUMugoOwq1fmWV3ysQFvWAKyVv",
- "note": "打王时段外也会整理背包；到点马上开工（以前最多晚 10 分钟）；过了时段才要出发的王不去",
- "date": "2026-12-05T01:33"
+ "ver": 67,
+ "sig": "MEQCIFYPaUTTdt+vpaOcYTpPlVHrtJZKcyIz3v8onuB8qmlZAiAN2pecopW/P+wxo9coXPgSETJluhADXRWZ7d0V3+mCYg==",
+ "note": "打王时段外有人在手动玩时，不整理背包",
+ "date": "2026-12-05T02:09"
 }
