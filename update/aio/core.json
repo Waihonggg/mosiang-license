@@ -1,6 +1,6 @@
 {
- "ver": 65,
- "sig": "MEQCIFM1ngzgn3koQVLL9eI4JKZ0L2kHJiCwKB+RvOJMYCpTAiB/K6kOCxW6CSEK7to/UVDrAL1AGW16pZKCqrjJM3OYSQ==",
- "note": "清背包：浮字盖住的图标会再看一次，不会误点开装备",
- "date": "2026-12-04T23:38"
+ "ver": 66,
+ "sig": "MEYCIQCNWJsqZs8x3k5pdkYiGsLKmr9maAUFpDtDIjN8Q20jpQIhAOwFx7Nmmne8PHkiKqvUMugoOwq1fmWV3ysQFvWAKyVv",
+ "note": "打王时段外也会整理背包；到点马上开工（以前最多晚 10 分钟）；过了时段才要出发的王不去",
+ "date": "2026-12-05T01:33"
 }
