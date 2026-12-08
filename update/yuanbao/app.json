@@ -1,6 +1,6 @@
 {
- "ver": 12,
- "sig": "MEUCIAxiVJKmdU/uvMBVIV93+hycooPrB6um0FpfjCgDj60EAiEAqrKtziMNT6hQ/A480I8IifjQntByJ3yzV3W68wRgdwY=",
- "note": "刷新后盯着第一格直到新的最低价列表出来（以前刷新太快，常读到旧列表或晚到的最高价列表，便宜单要刷新几次才看到）",
- "date": "2026-11-05T15:35"
+ "ver": 13,
+ "sig": "MEYCIQCkSk4ffyImBIotMvnWYz9WavvKEwWMwdbDhenJTGTITAIhAMUJZBlqzZgVL/TJRc8g7QN9YCytTzfhzEb7hX3TOVam",
+ "note": "按数量定价：50个<设定价、100个<2倍、200个<3倍（其他数量不买）；买前核对价钱位数和第一格没变，防买错",
+ "date": "2026-12-08T04:19"
 }
