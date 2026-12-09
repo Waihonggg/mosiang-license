@@ -1,6 +1,6 @@
 {
- "ver": 14,
- "sig": "MEUCIFOCxi6ByRSIjLlhmmg3xkFAV0v0ZxP9hgRWPItbpAjrAiEA6c4GhXrfPUhScJF/NILVImF8hjkPpVtN4OJRvHVG0Ao=",
- "note": "点击没反应时会自己加长点击，还不行就提醒你开关无障碍或重启云手机；正常时速度不变",
- "date": "2026-12-08T14:22"
+ "ver": 15,
+ "sig": "MEQCIEy5WKg/fL+lixLZazMp9iJKGWuqxNsgmUOgwDTAQrfpAiAWDEM6Md1Cu3PC5KfMr+CCpj4bZH+dw8HFfvIcjcgj4w==",
+ "note": "修好 open 码第一次激活一直显示「需要联网」：重开 App 等它更新到 #15 再按激活",
+ "date": "2026-12-09T14:52"
 }
