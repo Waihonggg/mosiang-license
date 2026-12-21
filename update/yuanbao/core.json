@@ -1,6 +1,6 @@
 {
- "ver": 17,
- "sig": "MEUCIQDYK6XAvhIFllNCIMY5R9ciFK0L+MLoRrYtWYwYs8KLVQIgfjNqz2JluiMevdipHE3A+ETyeQaC8hcZ0jUJffCyiME=",
- "note": "买贵保险：点确定前核对确认框的价钱（每台手机只在前几单），买贵第二次自动停止",
- "date": "2026-12-21T09:09"
+ "ver": 18,
+ "sig": "MEQCIGHc524sYdpT0akssW2OGCYfReJ9rCf+YQxoJNSHTZ92AiBY7afndphvpsiUAq7NMCDB85N8/awHHvehzD6B26H77A==",
+ "note": "修正：金币不够买市场上的单时会卡住不刷新；现在先跳过，继续抢别的",
+ "date": "2026-12-21T16:47"
 }
