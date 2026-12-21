@@ -1,6 +1,6 @@
 {
- "ver": 15,
- "sig": "MEUCIHlsmAbXCMS8IAYNKk1xJivW2galEYwDA8AkQdySdz4jAiEAor3L/HuDZTRLmEIhMeuEJKVFNkRWkI+An8IDnobtS2M=",
- "note": "修好 open 码第一次激活一直显示「需要联网」：重开 App 等它更新到 #15 再按激活",
- "date": "2026-12-09T14:52"
+ "ver": 16,
+ "sig": "MEQCIGR8knmUT7VCCfT9giIAq5NHrv1dmrQPUlzgQTIZf6EUAiAKund5a+2vu06BdZ8BseuFBM8BN6igm9fNphXi3Ct3Jg==",
+ "note": "刷新快很多：盯着每张新画面，看到便宜的马上点到确定；整页 6 张都看；卡住会自己恢复",
+ "date": "2026-12-21T05:15"
 }
