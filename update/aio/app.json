@@ -1,6 +1,6 @@
 {
- "ver": 70,
- "sig": "MEUCIQDIlLw714Q7GFGg+aUVAvZmk2o+QDEDLHlXJJbbWJAX8wIgd9m50tHjf37AbrSidm2bGHTHQt7uld3cxPMfE0DXSWI=",
- "note": "打完王马上走，不再多等；王死了更快发现；报已死但王还活着会回去打完",
- "date": "2026-12-22T01:12"
+ "ver": 71,
+ "sig": "MEUCIFvfDJpoKjAUF/4Oq2j2+ABwebctY08nwtrPjyeX9CrEAiEAv5OgW9fVKbtERZhc+nWM4nXzbV5d9/vUxiLaYtEcMIw=",
+ "note": "激活不用联网：贴上激活码按激活就能用；断网超过 24 小时也不会停",
+ "date": "2026-12-23T17:05"
 }
