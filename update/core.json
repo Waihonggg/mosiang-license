@@ -1,6 +1,6 @@
 {
- "ver": 65,
- "sig": "MEQCIElg6czjSIAMU0K/1YHRH0rnHZ+7G9JhQDsAp3ZOE8FMAiBkZwR6FEvK3GnyyygH/Wp0Ekxj/yIX+ENigYheQK1sUA==",
- "note": "修：刚打开App就按「恢复全部点位」会报错把App关掉",
- "date": "2026-11-04T15:14"
+ "ver": 66,
+ "sig": "MEUCIFLyZdNz9PkueHMf/kgTY2O5DqojiD6C0NA7LXugXhN3AiEA0gfNrA0fEyCBdRP/MmvdGdT/OZcxzGZo5ZNsi3PGb7I=",
+ "note": "激活不用联网：码对就能直接用；修好有网也说「第一次激活需要联网」",
+ "date": "2026-12-23T17:22"
 }
