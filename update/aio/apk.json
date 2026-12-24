@@ -1,6 +1,6 @@
 {
- "ver": "1.0.1",
- "shell": 2,
+ "ver": "1.0.2",
+ "shell": 3,
  "url": "https://github.com/Waihonggg/mosiang-license/releases/download/aio-latest/mosiang-aio.apk",
- "note": "1.0.1：悬浮球、建号/升级、开始自动开游戏、画面在线更新"
+ "note": "1.0.2：激活不用联网，自带最新功能 #71"
 }
