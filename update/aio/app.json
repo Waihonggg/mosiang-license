@@ -1,6 +1,6 @@
 {
- "ver": 73,
- "sig": "MEUCICILd1TT4MdfgFaCpK6GJnG8YDyBjjbK2IX3jrFPi6r/AiEA5DjkCUfmP6mK4jqnuduMCs8wnRxMHEtUh9B0A7oI9Go=",
- "note": "技能书漏卖修好（页签没切到会重试、重新认图标）；寄信卡住会截图、自动重启游戏，不再一直停着",
- "date": "2026-12-30T11:01"
+ "ver": 74,
+ "sig": "MEUCIFLFQ/LzGs/SrWOXUkOrzE3F684EmEu7vR9Z/WDyaZDZAiEA0cnslm0VAkNYynVwrJQfOyjlbz7+LTi2i2c4Z7VGojA=",
+ "note": "一键出售金装：没打开会再按、重开背包再试；真的打不开会马上截图",
+ "date": "2026-12-30T16:03"
 }
