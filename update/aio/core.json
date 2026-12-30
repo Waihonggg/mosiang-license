@@ -1,6 +1,6 @@
 {
- "ver": 72,
- "sig": "MEYCIQDjtkA+c/i5oMSPl0lrGW/mbU3qumtEHHfgy9tmTZT2TAIhAKsf8NOYRjsuR6frm0qn1Mv+VtuOIqms7CY9BpZhuebF",
- "note": "关挂机确认真的关掉才走（少迟到）；到了王的地图还在走路就等走完再打",
- "date": "2026-12-27T02:37"
+ "ver": 73,
+ "sig": "MEYCIQDK9lJF/Y4GHOtEU10ih5EM3EiVIEKQUFvAxqV16pE1LgIhAIkLyAsAWyk5XBQ21F5WBkB59S7fokCr+BP9j7W6wbHc",
+ "note": "技能书漏卖修好（页签没切到会重试、重新认图标）；寄信卡住会截图、自动重启游戏，不再一直停着",
+ "date": "2026-12-30T11:01"
 }
